@@ -1,0 +1,7 @@
+
+spring:
+  application:
+    name: spring_api
+
+server:
+  port: 14000
